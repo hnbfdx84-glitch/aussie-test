@@ -1,0 +1,200 @@
+.excel-toolbar,
+.excel-bar,
+.excel-actions,
+.tool-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.excel-toolbar,
+.excel-bar {
+  margin-bottom: 12px;
+}
+
+.excel-page > .el-table + .excel-toolbar,
+.excel-page > .region-table + .excel-toolbar {
+  margin-top: 12px;
+}
+
+.excel-toolbar .el-button,
+.excel-toolbar .el-button + .el-button,
+.excel-bar .el-button,
+.excel-bar .el-button + .el-button,
+.excel-actions .el-button,
+.excel-actions .el-button + .el-button,
+.tool-group .el-button,
+.tool-group .el-button + .el-button,
+.excel-query .el-button,
+.excel-query .el-button + .el-button,
+.excel-op-col .el-button,
+.excel-op-col .el-button + .el-button {
+  margin-left: 0;
+}
+
+.excel-query.el-form--inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-bottom: 12px;
+}
+
+.excel-list-bar {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+}
+
+.excel-list-bar > .excel-query.el-form--inline {
+  flex: none;
+  flex-wrap: nowrap;
+  margin-bottom: 0;
+}
+
+.excel-query.el-form--inline .el-form-item {
+  margin: 0;
+}
+
+.excel-query .el-form-item__content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.excel-form {
+  max-width: 640px;
+}
+
+.excel-form .el-select,
+.excel-form .el-input,
+.excel-form .el-textarea {
+  width: 100%;
+}
+
+.excel-sheet-page > .el-alert,
+.excel-page > .el-alert {
+  margin-bottom: 8px;
+  flex: none;
+}
+
+.excel-bar .sheet-name {
+  margin-left: auto;
+  padding-left: 8px;
+  color: var(--el-text-color-primary);
+  font-weight: 600;
+  line-height: 32px;
+}
+
+.excel-op-col .cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow: visible;
+  white-space: nowrap;
+}
+
+.excel-op-col .el-button.is-link {
+  height: 24px;
+  padding: 0 2px;
+}
+
+.excel-more-pop.el-popper {
+  min-width: 132px;
+  padding: 6px 0;
+}
+
+.excel-more-menu {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.excel-more-menu .el-button {
+  justify-content: flex-start;
+  height: 32px;
+  margin: 0;
+  padding: 0 16px;
+  border-radius: 0;
+}
+
+.excel-more-menu .el-button.is-link {
+  color: var(--el-text-color-regular);
+}
+
+.excel-more-menu .el-button.is-link:hover {
+  color: var(--el-color-primary);
+  background: var(--el-fill-color-light);
+}
+
+.excel-more-menu .el-button.is-link.el-button--danger,
+.excel-more-menu .el-button.is-link.el-button--danger:hover {
+  color: var(--el-color-danger);
+}
+
+.excel-note {
+  margin: 0;
+  color: #909399;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.excel-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 32px;
+}
+
+.excel-switch .form-tip {
+  color: #909399;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.tool-group .el-color-picker {
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+}
+
+.workbench .toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+
+.workbench .formula .el-input {
+  flex: 1;
+}
+
+.excel-checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+.excel-checks .el-checkbox {
+  margin-right: 0;
+  height: 28px;
+}
+
+.role-card {
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  background: #fafafa;
+  border: 1px solid #ebeef5;
+  border-radius: 4px;
+}
+
+.role-card .role-name {
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+html.dark .role-card {
+  background: #161616;
+  border-color: #303030;
+}
