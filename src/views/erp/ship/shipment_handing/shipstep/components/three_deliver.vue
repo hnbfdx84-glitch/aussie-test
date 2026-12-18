@@ -340,7 +340,6 @@
 						 <div v-if="scope.row.packagesku">{{scope.row.packagesku.fulfillable}}</div>
 					      <div v-else>0</div>
 					</template>
-					
 				</el-table-column>
 				<el-table-column prop="number" label="出库数量"   >
 					<template  #default="scope">
