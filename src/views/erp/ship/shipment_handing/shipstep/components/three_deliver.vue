@@ -394,7 +394,7 @@
 	import ShipmentOpt from"./shipment_operator.vue"
 	import shipmenthandlingApi from '@/api/erp/ship/shipmenthandlingApi.js';
     import transportationApi from '@/api/erp/ship/transportationApi.js';
-	import shipmenthandlingV2Api from '@/api/erp/ship/shipmentPlacementApi.js';
+	// import shipmenthandlingV2Api from '@/api/erp/shipV2/shipmentPlacementApi.js';
 	import { useRoute,useRouter } from 'vue-router'
 	import {formatFloat,dateFormat,dateTimesFormat,CheckInputInt,CheckInputFloat,CheckALLFloat} from '@/utils/index.js';
 	import { ElMessage,ElMessageBox } from 'element-plus';
@@ -918,16 +918,16 @@
 					data.shipmentid = shipInfoAll.shipmentid;
 					data.transtype=form.tranType;
 					data.actiontype=type;
-					shipmenthandlingV2Api.saveTransTrace(data).then(res => {
-						ElMessage.success('操作成功！');
-						saveTransLoading.value=false;
-						pkgLoading.value=true;
-						if(res.data && res.data.operationid){
-							operationRef.value.show(res.data.operationid,0);
-						}
-					}).catch(e=>{
-						saveTransLoading.value=false;
-					})
+					// shipmenthandlingV2Api.saveTransTrace(data).then(res => {
+					// 	ElMessage.success('操作成功！');
+					// 	saveTransLoading.value=false;
+					// 	pkgLoading.value=true;
+					// 	if(res.data && res.data.operationid){
+					// 		operationRef.value.show(res.data.operationid,0);
+					// 	}
+					// }).catch(e=>{
+					// 	saveTransLoading.value=false;
+					// })
 					
 				}
 				function handleOperationChange(data){
@@ -936,9 +936,9 @@
 						var param={};
 						param.shipmentid = shipInfoAll.shipmentid;
 						if(parseInt(shipInfoAll.shipment.status)<6){
-							shipmenthandlingV2Api.feedbackTransTrace(param).then(res=>{
-								 ElMessage.success('操作成功！');
-							})
+							// shipmenthandlingV2Api.feedbackTransTrace(param).then(res=>{
+							// 	 ElMessage.success('操作成功！');
+							// })
 						}
 					    
 					}
