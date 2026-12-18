@@ -7,6 +7,7 @@ function listPlacementOptions(data){
 function generatePlacementOptions(data){
 	return request.get('/amazon/api/v2/shipInboundPlan/shipment/generatePlacementOptions',{params:data});
 }
+
 function confirmPlacementOption(data){
 	return request.get('/amazon/api/v2/shipInboundPlan/shipment/confirmPlacementOption',{params:data});
 }
